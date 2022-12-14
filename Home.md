@@ -3,7 +3,7 @@ Computer Science Department
 420 – 411 Ecommerce
 
 
-USER GUIDE
+USER GUIDE - FINAL PROJECT 
 
 
 
