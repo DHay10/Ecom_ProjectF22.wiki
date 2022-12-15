@@ -1,7 +1,6 @@
-VANIER COLLEGE
-
-## Computer Science Department
-## 420 – 411 VA Ecommerce
+### VANIER COLLEGE
+### Computer Science Department
+### 420 – 411 VA Ecommerce
 
 
 
