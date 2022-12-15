@@ -1,14 +1,17 @@
 VANIER COLLEGE
+
 Computer Science Department
 420 – 411 Ecommerce
 
 
-USER GUIDE - FINAL PROJECT 
 
+
+> USER GUIDE - FINAL PROJECT 
 
 
 
 Team Members:
-Ashmitha Kanagiah
-Andy-Tason Nguyen Chao
-Md Saqliyan Islam
+* Ashmitha Kanagiah
+* Andy-Tason Nguyen Chao,
+* Md Saqliyan Islam
+***
