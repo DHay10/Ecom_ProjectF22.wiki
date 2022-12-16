@@ -51,5 +51,3 @@ Step 8: Your reply to the customer’s inquiries will be displayed in the ‘Cus
 ![image](https://user-images.githubusercontent.com/70528522/207490076-ac23c302-1e7f-491f-b194-40c0839b1746.png)
 
  
-
-
