@@ -12,6 +12,6 @@
 
 #### Team Members:
 * Ashmitha Kanagiah
-* Andy-Tason Nguyen Chao,
+* Andy-Tason Nguyen Chao
 * Md Saqliyan Islam
 
