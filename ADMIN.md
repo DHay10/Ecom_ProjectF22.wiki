@@ -20,7 +20,7 @@ Is featured: When you click the ‘is featured’ box, your product will be disp
 ![image](https://user-images.githubusercontent.com/70528522/207489893-bda4475f-a51d-435e-9697-cd9c7ac57c64.png)
 
  
-> Step 3.1: When your product is displayed in the ‘is featured’.
+> Step 3.1: This is when your product is displayed in the ‘is featured’:
 ![image](https://user-images.githubusercontent.com/70528522/207489914-34f7dfff-d67a-4c52-9bf8-ed793756fbf6.png)
 
  
@@ -30,7 +30,7 @@ Is featured: When you click the ‘is featured’ box, your product will be disp
  
 
 
-> Step 5: Click details from the ‘Product List’ and edit any information of the listed product.
+> Step 5: Click "details" from the ‘Product List’ and edit any information of the listed product.
 ![image](https://user-images.githubusercontent.com/70528522/207489973-8029c526-28e7-4b4b-a2af-8eef408558a1.png)
 
  
